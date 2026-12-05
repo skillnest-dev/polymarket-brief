@@ -1,0 +1,12 @@
+{
+  "name": "polymarket-brief",
+  "description": "polymarket-brief skill from SkillNest (skillnest.dev)",
+  "owner": { "name": "SkillNest", "url": "https://skillnest.dev" },
+  "plugins": [
+    {
+      "name": "polymarket-brief",
+      "source": "./",
+      "description": "Live crowd-forecast odds from Polymarket, read-only. No API key."
+    }
+  ]
+}

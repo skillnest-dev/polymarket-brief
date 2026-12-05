@@ -1,0 +1,10 @@
+{
+  "name": "polymarket-brief",
+  "version": "1.0.0",
+  "description": "Live crowd-forecast odds from Polymarket for your agent: search, event breakdowns, trending, biggest movers, price history and a watchlist. Read-only, no API key.",
+  "author": { "name": "SkillNest", "url": "https://skillnest.dev" },
+  "homepage": "https://skillnest.dev",
+  "repository": "https://github.com/skillnest-dev/polymarket-brief",
+  "license": "MIT",
+  "keywords": ["polymarket", "prediction-markets", "forecasting", "odds", "data", "claude-code"]
+}
